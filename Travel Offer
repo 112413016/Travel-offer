@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Travel Offer</title>
+</head>
+
+<body bgcolor="lightyellow">
+
+<center>
+<h1>🏞️ Travel Trip Offer 🏞️</h1>
+</center>
+
+<form>
+
+<h2>🎊 Travel Price 🎊</h2>
+
+💰 <b>Original Price: <del>₹20,000</del></b><br><br>
+
+🎉💵 <b>Offer Price: ₹15,000</b><br><br>
+
+🔥💸 <b>Special Offer Price: ₹12,000</b>
+
+<hr>
+
+<h2>🍽️ Food Offer 🍽️</h2>
+
+<label><input type="radio" name="food"> 🍕 Veg Meal</label><br>
+<label><input type="radio" name="food"> 🍗 Non-Veg Meal</label><br><br>
+
+<label><input type="checkbox"> 🥗 Healthy Salad</label><br>
+<label><input type="checkbox"> 🍎 Fresh Fruits</label><br>
+<label><input type="checkbox"> 🍧 Ice Cream</label><br>
+<label><input type="checkbox"> 🎂 Special Cake</label><br>
+<label><input type="checkbox"> 🥤 Fresh Juice</label><br><br>
+
+<a href="contact.html">Next ➡️</a>
+
+</form>
+
+</body>
+</html>
